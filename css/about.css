@@ -1,0 +1,273 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background-color: #ffffff;
+    color: #333;
+}
+
+
+* {
+    margin: 0;
+    padding: 0;
+    font-family: "Oswald", sans-serif;
+}
+
+nav {
+    display: flex;
+    padding: 2% 6%;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav img {
+    width: 56px;
+}
+
+.navbar .nav-link {
+    color: white;
+    font-size: 15px;
+    font-weight: 500;
+    margin: 0 8px;
+}
+
+.navbar .nav-link:hover,
+.navbar .nav-link.active {
+    color: #ff6b3d;
+}
+
+.nav-item .btn {
+    background: #E35B1C;
+    color: white;
+    border: none;
+    outline: none;
+}
+
+.nav-item .btn:hover {
+    background: #e4582f;
+    color: white;
+}
+.hero {
+    background: linear-gradient(rgba(255,87,34,0.85), rgba(163, 53, 53, 0.85)),
+    url('https://images.unsplash.com/photo-1555396273-367ea4eb4db5');
+    background-size: cover;
+    background-position: center;
+    height: 75vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: white;
+    padding: 20px;
+}
+
+.hero h1 {
+    font-size: 48px;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    max-width: 700px;
+    margin: auto;
+    font-size: 18px;
+    line-height: 1.6;
+}
+
+.about-section {
+    display: flex;
+    padding: 80px 10%;
+    align-items: center;
+    gap: 50px;
+}
+
+.about-text {
+    flex: 1;
+}
+
+.about-text h2 {
+    color: #ff5722;
+    margin-bottom: 20px;
+    font-size: 32px;
+}
+
+.about-text p {
+    margin-bottom: 15px;
+    line-height: 1.7;
+}
+
+.about-image {
+    flex: 1;
+}
+
+.about-image img {
+    width: 100%;
+    border-radius: 12px;
+}
+
+.features {
+    background-color: #fff3e0;
+    padding: 80px 10%;
+    text-align: center;
+}
+
+.features h2 {
+    color: #ff5722;
+    margin-bottom: 50px;
+    font-size: 32px;
+}
+
+.cards {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.card {
+    background: white;
+    padding: 30px 25px;
+    border-radius: 12px;
+    width: 280px;
+    box-shadow: 0 6px 18px rgba(0,0,0,0.08);
+    transition: 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+}
+
+.card h3 {
+    color: #ff0000;
+    margin-bottom: 12px;
+}
+
+.card p {
+    line-height: 1.6;
+}
+
+.team {
+    padding: 80px 10%;
+    text-align: center;
+}
+
+.team h2 {
+    color: #ff5722;
+    margin-bottom: 50px;
+    font-size: 32px;
+}
+
+.team-cards {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.team-card {
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    width: 240px;
+    box-shadow: 0 6px 18px rgba(0,0,0,0.08);
+    transition: 0.3s ease;
+}
+
+.team-card:hover {
+    transform: scale(1.05);
+}
+
+.team-card img {
+    width: 100%;
+    border-radius: 10px;
+    margin-bottom: 15px;
+}
+
+.team-card h4 {
+    color: #ff0000;
+    margin-bottom: 5px;
+}
+
+footer {
+    background-color: #ff5722;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 60px;
+}
+
+@media (max-width: 992px) {
+    .about-section {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .hero h1 {
+        font-size: 36px;
+    }
+
+    .hero p {
+        font-size: 16px;
+    }
+}
+
+@media (max-width: 600px) {
+    .hero {
+        height: 60vh;
+    }
+
+    .hero h1 {
+        font-size: 28px;
+    }
+
+    .about-section,
+    .features,
+    .team {
+        padding: 60px 6%;
+    }
+
+    .card,
+    .team-card {
+        width: 100%;
+        max-width: 350px;
+    }
+}
+footer {
+  background: #111;
+  color: #ccc;
+  text-align: center;
+  padding: 35px 20px;
+}
+footer h2 {
+  color: white;
+  margin-bottom: 8px;
+}
+.socials{
+margin:18px 0;
+display:flex;
+justify-content:center;
+gap:18px;
+}
+
+.socials a{
+width:40px;
+height:40px;
+display:flex;
+align-items:center;
+justify-content:center;
+border-radius:50%;
+background:#222;
+color:white;
+text-decoration:none;
+font-weight:600;
+font-size:18px;
+transition:.3s;
+}
+
+.socials a:hover{
+background:#ff6b3d;
+transform:translateY(-4px);
+}
